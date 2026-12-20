@@ -40,20 +40,20 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 December 2025 - To: 18 December 2026
+From: 19 December 2025 - To: 19 December 2026
 
-Total Time: 68 hrs 30 mins
+Total Time: 72 hrs 24 mins
 
-Markdown        22 hrs 39 mins        ████████░░░░░░░░░░░░░░░░░   32.14 %
-Python          11 hrs 11 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.87 %
-TypeScript      8 hrs 38 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.27 %
-Bash            6 hrs 14 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.86 %
-YAML            5 hrs 43 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.13 %
-C#              2 hrs 3 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.93 %
-Other           2 hrs                 ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.85 %
-Terraform       1 hr 54 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.71 %
-HTML            1 hr 48 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.57 %
-CSS             1 hr 13 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.75 %
+Markdown        24 hrs 13 mins        ████████░░░░░░░░░░░░░░░░░   32.44 %
+Python          11 hrs 16 mins        ███▓░░░░░░░░░░░░░░░░░░░░░   15.10 %
+TypeScript      8 hrs 38 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.58 %
+Bash            6 hrs 39 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.92 %
+YAML            6 hrs 24 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 %
+Terraform       2 hrs 38 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 %
+Other           2 hrs 16 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.05 %
+C#              2 hrs 3 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.76 %
+HTML            1 hr 48 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.43 %
+HCL             1 hr 32 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.08 %
 ```
 
 <!--END_SECTION:waka-->
